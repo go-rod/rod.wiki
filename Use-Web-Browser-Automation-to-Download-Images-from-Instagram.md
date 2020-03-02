@@ -10,3 +10,6 @@ Alice wants to enjoy some doggy photos from Instagram. After she navigates to th
 This is what she wants the thumbnail to be:
 
 ![to be](https://user-images.githubusercontent.com/1415488/75681063-2d3dc100-5cd6-11ea-9f0e-5a0611282c6d.png)
+
+Let's write a program to help her.
+
